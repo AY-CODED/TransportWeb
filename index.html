@@ -3,11 +3,196 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Global Logistics Solutions - Fast & Reliable</title>
+    <!-- Linking external CSS file -->
     <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
-    
+
+    <!-- Header Section -->
+    <header>
+        <div class="container">
+            <a href="#" class="logo">
+                <i class="fas fa-truck-moving"></i> GlobalLogistics
+            </a>
+            <nav class="navbar">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#tracking">Tracking</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Reliable Transportation & Logistics Solutions</h1>
+            <p>Moving your world, one shipment at a time. Fast, secure, and worldwide.</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary">Get a Quote</a>
+                <a href="#tracking" class="btn btn-secondary">Track Shipment</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services section-padding">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <p class="section-subtitle">Comprehensive logistics solutions tailored to your needs.</p>
+
+            <div class="service-grid">
+                <!-- Service 1 -->
+                <div class="service-card">
+                    <i class="fas fa-truck"></i>
+                    <h3>Road Freight</h3>
+                    <p>Reliable ground transport for domestic and cross-border shipments with real-time monitoring.</p>
+                </div>
+                <!-- Service 2 -->
+                <div class="service-card">
+                    <i class="fas fa-plane"></i>
+                    <h3>Air Freight</h3>
+                    <p>Fastest delivery for urgent cargo. Global reach with our extensive airline network.</p>
+                </div>
+                <!-- Service 3 -->
+                <div class="service-card">
+                    <i class="fas fa-ship"></i>
+                    <h3>Ocean Freight</h3>
+                    <p>Cost-effective shipping for large volumes. FCL and LCL options available worldwide.</p>
+                </div>
+                <!-- Service 4 -->
+                <div class="service-card">
+                    <i class="fas fa-warehouse"></i>
+                    <h3>Warehousing</h3>
+                    <p>Secure storage solutions with inventory management and distribution services.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tracking Section -->
+    <section id="tracking" class="tracking section-padding">
+        <div class="container">
+            <div class="tracking-content">
+                <h2>Track Your Shipment</h2>
+                <p>Enter your tracking ID to see the current status of your cargo.</p>
+                <form id="tracking-form">
+                    <input type="text" id="tracking-id" placeholder="Enter Tracking ID (e.g., TRK12345)" required>
+                    <button type="submit" class="btn btn-primary">Track</button>
+                </form>
+                <div id="tracking-result" class="tracking-result"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section-padding">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text">
+                    <h2>Why Choose Us?</h2>
+                    <p>With over 20 years of experience in the logistics industry, GlobalLogistics is committed to providing top-tier supply chain solutions. We prioritize speed, safety, and customer satisfaction.</p>
+                    <ul class="features-list">
+                        <li><i class="fas fa-check-circle"></i> Global Network Coverage</li>
+                        <li><i class="fas fa-check-circle"></i> 24/7 Customer Support</li>
+                        <li><i class="fas fa-check-circle"></i> Real-time Cargo Tracking</li>
+                        <li><i class="fas fa-check-circle"></i> Secure Warehousing</li>
+                    </ul>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <h3>10k+</h3>
+                        <p>Happy Clients</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>500+</h3>
+                        <p>Global Partners</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>1M+</h3>
+                        <p>Delivered Packages</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section-padding">
+        <div class="container">
+            <h2 class="section-title">Request a Quote</h2>
+            <p class="section-subtitle">Get in touch with us for a custom shipping solution.</p>
+
+            <div class="contact-wrapper">
+                <form id="contact-form">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <select id="subject">
+                            <option value="quote">Get a Quote</option>
+                            <option value="support">Customer Support</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" rows="5" placeholder="Details about your shipment..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>GlobalLogistics</h3>
+                    <p>Your trusted partner in global transportation.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Follow Us</h4>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 GlobalLogistics. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript File -->
     <script src="script.js"></script>
 </body>
 </html>
